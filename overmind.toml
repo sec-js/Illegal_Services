@@ -1,0 +1,17 @@
+base-url = "https://api.overmindlab.ai"
+project-id = "4ce45528-0bf3-4ac3-8f72-ccf1994c8522"
+project-name = "Illegal_Services"
+repo_summary = "Illegal Services is a small Electron desktop application (main.js, preload.js, renderer.js) that displays a bookmark catalog loaded from links.json and opens http/https links in the system browser. It bundles third-party Windows utilities under lib/. The repository contains no LLM calls, prompts, agents or AI SDK usage, so no AI capabilities were found."
+trace-provider = "overmind"
+version = "0.2.1"
+
+[repository_snapshot]
+repository = "sec-js/Illegal_Services"
+directory = "."
+branch = "overmind-onboarding"
+commit = "718bf03b9aea4b39b7eef7b8620f7327f6196d76"
+dirty = false
+fingerprint = "c2414631e2bcd96571d1af678dc53a737376d5b4807ceaa50b3b3feceff9b8d8"
+scanned_at = "2026-12-27T08:55:54.733846+00:00"
+
+[capabilities]
